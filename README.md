@@ -46,4 +46,4 @@ Adhya A, Banerjee N, Chatterjee P. Context-Aware Hematological Intelligence: III
 Please also cite the original datasets listed above.
 
 ## Contact
-Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in
+Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in, prathit@omnihemei.com
