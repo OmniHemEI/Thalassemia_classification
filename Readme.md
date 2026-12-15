@@ -1,1 +1,0 @@
-#classify thalassemia from anemia
